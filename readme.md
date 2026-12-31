@@ -1,5 +1,5 @@
 # IILMo
-IILMoは"**Institute for Implementing Life with Moe-characters**"の略であり、その名の通り「萌えキャラのいる生活」を「実装」する事を目標に研究活動を行う集団(?)です。
+IILMoは"**Institute for Implementing Life with Moe-characters**"の略であり、その名の通り「萌えキャラのいる生活」を「実装」する事を目標に研究活動を行っています。
 
 我々の使命は萌えキャラのいる日常を「**実装**」することです。\
 この世界には萌えキャラが存在しないという致命的なバグがあり、しかしながら修正の兆候がありません。すなわち我々の手で実装する必要があるのです。
